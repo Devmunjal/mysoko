@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "My Soko Partner",
+    "slug": "mysoko-partner",
+    "scheme": "mysokopartner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mysoko.partner",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "My Soko Partner uses your location to pin your store so riders can find you."
+      }
+    },
+    "android": {
+      "package": "com.mysoko.partner",
+      "adaptiveIcon": {
+        "backgroundColor": "#2E7D5B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "My Soko Partner uses your location to pin your store so riders can find you."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow My Soko Partner to use your photos for menu items and store logo."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F3FAF6"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "apiUrl": "http://localhost:8080"
+    }
+  }
+}
